@@ -1,6 +1,6 @@
 // src/App.tsx
 import './App.css';
-import Registration from './auth.tsx';
+import Registration from './auth';
 
 function App() {
     return (
